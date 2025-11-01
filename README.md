@@ -9,7 +9,7 @@ A modern, fully functional **desktop calculator** built using **Java Swing**. Fe
 - **Clear (AC)**: Reset the display
 
 ## Screenshots
-![Calculator Screenshot](screenshot.png)
+![Calculator Screenshot](Screenshot.png)
 
 ## Prerequisites
 
